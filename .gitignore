@@ -1,1 +1,5 @@
 .codegraph/
+.env
+/docker-compose.override.yaml
+/data/logs/
+/data/laravel/

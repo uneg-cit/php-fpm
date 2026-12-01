@@ -10,7 +10,6 @@ on:
         default: "8.3"
         type: choice
         options:
-          - "8.1"
           - "8.2"
           - "8.3"
           - "8.4"
@@ -43,6 +42,7 @@ jobs:
         with:
           context: .
           file: ./php.bienes.Dockerfile
+          platforms: linux/amd64
           push: true
           tags: |
             ghcr.io/${{ github.repository }}:${{ inputs.php_version }}-bienes
